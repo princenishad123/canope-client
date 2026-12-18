@@ -8,7 +8,7 @@ const GoogleAuthButton = () => {
   const handleGoogleSuccess = async (credentialResponse: any) => {
     try {
       const { data } = await axios.post(
-        `${process.env.NEXT_PUBLIC_SERVER_URL}/auth/google`,
+        `https://canope-server.onrender.com/auth/google`,
         {
           idToken: credentialResponse.credential,
         }
